@@ -1,0 +1,76 @@
+# ==============================================================================
+# Local personal notes & project documentation (kept local — do not push)
+# ==============================================================================
+AGENT_REPO_SETUP.md
+RAZDAAR_PROJECT_CONTEXT.md
+RAZDAAR_LOCKED_SPEC_FOR_AGENTS.md
+Razdaar_context_for_agents.md
+skills-global-setup.md
+*.docx
+*.doc
+*.pdf
+*.pptx
+*.ppt
+
+# ==============================================================================
+# Datasets & medical imaging (never commit raw/processed data or PHI — CON-1)
+# ==============================================================================
+data/raw/
+data/processed/
+*.dcm
+*.DCM
+*.tif
+*.tiff
+*.rar
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# ==============================================================================
+# Model weights, adapters & checkpoints (stored in Kaggle/Colab/Drive — SEC-8)
+# ==============================================================================
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.gguf
+*.h5
+
+# ==============================================================================
+# Secrets, credentials & environment files (SEC-5)
+# ==============================================================================
+.env
+.env.*
+secrets/
+*.pem
+*.key
+auth-profiles.json
+
+# ==============================================================================
+# Python, Jupyter, IDEs & OS artifacts
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.playwright-mcp/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
